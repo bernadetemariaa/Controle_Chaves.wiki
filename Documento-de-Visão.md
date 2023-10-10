@@ -1,6 +1,6 @@
 #  1.1 Propósito
 
- Este documento tem como objetivo definir e organizar a entrega de chaves dos laboratórios de informática do Campus.
+ Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento de uma aplicação web para a entrega de chaves dos laboratórios de informática do Campus.
 
 # 1.2 Escopo
 Este projeto tem como finalidade monitorar a organização de entrega das chaves com organização e precisão.
