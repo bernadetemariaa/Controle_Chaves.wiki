@@ -15,7 +15,7 @@
 | --- | Como vigilante eu gostaria de que o aluno preenchesse um formulário que estivesse a data e o horário da entrega da chave e de quem pegou |
 | Coordenador  | Como coordenador eu desejo autorizar o uso da chave para o usuário |0
 | --- |  Como coordenador eu desejo saber qual o monitor que está com a posse das chaves |
-| --- |  Como monitor eu desejo repassar a posse da chave para outro usuário|
+| --- |  Como coordenador eu deseja dar autorizações para os alunos pegar as chaves quando preciso|
 
 
 
