@@ -9,8 +9,13 @@
 | --- |  Como professor eu desejo saber quais horários estão disponíveis para usar o laboratório|
 | Monitor | Como monitor eu desejo saber a localização das chaves|0
 | --- |  Como monitor eu desejo repassar a posse da chave para outro usuário|
+| --- |  Como monitor eu desejo saber quais laboratórios então sendo usados e quais não estão|
 | Vigilante |Como vigilante gostaria de acompanhar a entrega das chaves pelos monitores |0
+| --- | Como vigilante eu gostaria de ter a relação de alunos que conseguiram as chaves com a declaração dos professores |
+| --- | Como vigilante eu gostaria de que o aluno preenchesse um formulário que estivesse a data e o horário da entrega da chave e de quem pegou |
 | Coordenador  | Como coordenador eu desejo autorizar o uso da chave para o usuário |0
+| --- |  Como coordenador eu desejo saber qual o monitor que está com a posse das chaves |
+| --- |  Como monitor eu desejo repassar a posse da chave para outro usuário|
 
 
 
