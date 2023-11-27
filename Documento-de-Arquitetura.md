@@ -17,3 +17,15 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Coordenador | Pesquisar posse das chaves, gerar autorização e ter a localização das chaves|0
 | Vigilante | Ter a localização das chaves, notificar as entregas atrasadas,e gerar relação de alunos com a posse das chaves|0
 
+## 2.2 Descrições de Casos de Uso
+| Caso de Uso | Descrição |
+| --- | --- |
+| Gerar autorização | Gerar uma autorização para posse de chave|0
+| Pesquisar posse da chave| Pesquisar onde e com qual indivíduo está a chave |
+| Localização das chaves| Identificar em qual departamento a chave está|0
+| Relação de alunos coma chave| Será gerado uma relação dos alunos que tem a posse das chaves|0
+| Notificação de entregas atrasadas|  o vigilante receberá notificação quando alguma chave estiver com entrega atrasada|0
+
+# 3.Visão Lógica
+## 3.1 Classe
+
