@@ -10,4 +10,10 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ![Diagrama de Casos de Uso drawio](https://github.com/bernadetemariaa/Controle_Chaves/assets/136765297/a4d83cb0-804f-4b82-9224-1f2f125fe78b)
 
 ## 2.1 Atores de Casos de Uso
+| Ator | Descrição |
+| --- | --- |
+| Aluno | O aluno irá pesquisar a posse da chave, localizar chave e devolver|0
+| Professor | Gera autorização, tem acesso a localização das chaves como também a sua posse |0
+| Coordenador | Pesquisar posse das chaves, gerar autorização e ter a localização das chaves|0
+| Vigilante | Ter a localização das chaves, notificar as entregas atrasadas,e gerar relação de alunos com a posse das chaves|0
 
