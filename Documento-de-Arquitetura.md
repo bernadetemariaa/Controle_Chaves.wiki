@@ -28,4 +28,6 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 # 3.Visão Lógica
 ## 3.1 Classe
+![Diagrama de Classe-Chaves drawio](https://github.com/bernadetemariaa/Controle_Chaves/assets/136765297/613ad348-56f8-4e66-98d6-38331cdf28e8)
+
 
