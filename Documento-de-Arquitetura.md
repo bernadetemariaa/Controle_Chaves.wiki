@@ -30,4 +30,11 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 3.1 Classe
 ![Diagrama de Classe-Chaves drawio](https://github.com/bernadetemariaa/Controle_Chaves/assets/136765297/613ad348-56f8-4e66-98d6-38331cdf28e8)
 
+## 3.2 Colaboração entre Classes
+O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+## 3.2.1 Cartão CRC
+### Classe Posse
+![Captura de tela de 2023-11-28 13-40-05_updated_updated (1)](https://github.com/bernadetemariaa/Controle_Chaves/assets/144709301/e68d9d8a-6b57-4056-ab38-ecf6a2aaa408)
+
+
 
