@@ -37,18 +37,20 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 ![Captura de tela de 2023-11-28 13-40-05_updated_updated (1)](https://github.com/bernadetemariaa/Controle_Chaves/assets/144709301/e68d9d8a-6b57-4056-ab38-ecf6a2aaa408)
 
 ### 3.2.2 Lógica das Responsabilidade
-Classe:Posse
+Classe: Posse
 Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
 
 * Criar um objeto usuário com os dados recebidos.
 * Criar um objeto chave com os dados recebidos.
-* Verificar se o usuário e chave existem.
-* Verificar se a chave está disponível para uma nova posse.
-* Verificar se o usuário tem autorização para receber a posse da chave.
+* Verificar se o usuário existe.
+* Verificar se a chave existe.
+* Verificar se a chave está disponível.
+* Verificar autorização do usuário para posse da chave.
 
-Responsabilidade: emAberto() -Listar as chaves não desenvolvidas
+Responsabilidade: em Aberto() -Listar as chaves não desenvolvidas
 * Verificar posses que estejam com data de devolução em aberto.
-* Listar os dados do usuário e da chave
+* Criar uma lista de posses em abertos
+* Listar os dados do usuário e da chave da lista de posses em abertos
 
 
 
