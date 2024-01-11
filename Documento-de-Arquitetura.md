@@ -40,15 +40,15 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 Classe: Posse
 Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
 
-* Criar um objeto usuário com os dados recebidos
-* Criar um objeto chave com os dados recebidos
-* Verificar se o usuário existe
-* Verificar se a chave existe
-* Verificar se a chave está disponível
-* Verificar autorização do usuário para posse da chave
+* Criar um objeto usuário com os dados recebidos.
+* Criar um objeto chave com os dados recebidos.
+* Verificar se o usuário existe.
+* Verificar se a chave existe.
+* Verificar se a chave está disponível.
+* Verificar autorização do usuário para posse da chave.
 
 Responsabilidade: em Aberto() -Listar as chaves não desenvolvidas
-* Verificar posses que estejam com data de devolução em aberto
+* Verificar posses que estejam com data de devolução em aberto.
 * Criar uma lista de posses em abertos
 * Listar os dados do usuário e da chave da lista de posses em abertos
 
