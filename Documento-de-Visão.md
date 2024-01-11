@@ -17,15 +17,15 @@ A forma como se dá o controle e gestão da vida acadêmica dos docentes, princi
 
 Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
 
-<html>
-<body>
-<!--StartFragment--><h2 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--borderColor-muted, var(--color-border-muted)); color: rgb(31, 35, 40); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">2.2 Instrução do problema</h2>
-O problema seria | a dificuldade no controle das informações quanto à vida acadêmica dos alunos
-    --             | --
-que afeta | a diretoria, professores, alunos e responsáveis
-cujo impacto é | evasão escolar, falta de controle dos responsáveis e da direção
-e uma boa solução seria | um controle informatizado da vida acadêmica dos alunos com maior integração dos responsáveis.
+# 2.2
 
-<!--EndFragment-->
-</body>
-</html>
+
+
+
+
+
+
+
+# 4 Visão geral do produto
+# 4.1 Perspectiva do Produto
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de códigos de barra, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do aluno. Cada responsável terá acesso ao histórico escolar do aluno, que fornecerá informações como: número de faltas, boletim escolar e advertências ou suspensões.
