@@ -17,7 +17,7 @@ A forma como se dá o controle e gestão da vida acadêmica dos docentes, princi
 
 Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
 
-# 2.2
+# 2.2 Instrução do problema
 
 
 
